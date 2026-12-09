@@ -1,10 +1,6 @@
 # TSR Weapon Designer
 
-WALKER.WARSHIP
-
-A tool for the Supernatural Realm (TSR) development team. Pick a **tier** and a **role**, and it works out the damage numbers for a weapon so that its Power Score lands in the tier's band. It follows the "If you read nothing else" recipe from the Combat and Weapons Rebalancing Proposal I sent in. 
-
-TLDR; weapon damage and stat calculator based on the tier weapon you want to make.
+A small tool for the Supernatural Realm (TSR) team. Pick a **tier** and a **role**, and it works out the damage numbers for a weapon so that its Power Score lands in the tier's band. It follows the "If you read nothing else" recipe from the Combat and Weapons Rebalancing Proposal.
 
 No installs needed. You only need Python 3.8 or newer (https://www.python.org/downloads/).
 
@@ -24,13 +20,11 @@ The program asks, in order:
 5. The role's numbers (swing gap, recovery, hit window, hitbox). Press Enter to keep the defaults.
 6. Where in the band to aim (middle is recommended)
 
-# Note that this means the effect must be decided beforehand. If none, it's 0. ^^^
-
 You get a **design sheet** with the solved M1, finisher and Critical damage, the step-by-step working, a guardrail check, and where the weapon sits against the current roster. At the end it offers to save the sheet into `designs/`.
 
 ## What the effect score is
 
-Effects cost damage. **Each Utility point removes about 0.42 DPS.**
+Effects cost damage. Each Utility point removes about 0.42 DPS.
 
 | Effect | Utility |
 |---|---|
@@ -75,8 +69,7 @@ Everything the team might tune is in `weapon_balance/data/`. Edit the files in a
 - Numbers assume 400 stat points and Tier 7.
 - The Critical gain defaults to 6%, as in the recipe. The proposal's table solved some weapons at 5% to 9%, so results can differ slightly from it for those weapons. Use `--crit-gain` to match.
 - The Nightglass Scythe and Packmaster's Cleave are Soulbound, but their proposed numbers were solved for Legendary (about 132), so the roster flags them as below the Soulbound band (140-148). Re-solve them with `design --tier soulbound --role reach` (or `impact`).
+- The three built-in effect values come from the proposal and are marked agreed. Confirm them with the team.
 - The Mage Staff in the roster assumes scaling with 80% Mana.
 
 How the maths works: see `docs/HOW_IT_WORKS.md`.
-
-Thank you all :]

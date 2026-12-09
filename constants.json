@@ -1,0 +1,33 @@
+{
+  "_about": "Every number the Power Score model uses. Change a value here and the whole tool follows. All numbers assume the proposal's test conditions: 400 stat points, Tier 7.",
+
+  "sword_baseline_dps": 41.9,
+  "sword_range": 6.8,
+  "sword_width": 8.0,
+  "sword_hit_window_start": 0.24,
+
+  "reach_weight": 0.25,
+  "startup_weight": 0.15,
+
+  "tier_speedup": 0.88,
+  "crit_cooldown": 8.0,
+  "default_crit_gain": 0.06,
+  "string_m1_count": 3,
+
+  "sword_reference_damage": {
+    "m1": 23.3,
+    "finisher": 22.9,
+    "critical": 32.4
+  },
+
+  "guardrails": {
+    "max_m1_range": 11.0,
+    "max_m1_width": 12.0,
+    "max_hit_window_start": 0.45
+  },
+
+  "advisory": {
+    "min_damage_score": 70.0,
+    "max_damage_score": 150.0
+  }
+}

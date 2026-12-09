@@ -1,0 +1,18 @@
+{
+  "name": "Example Rapier",
+  "tier": "rare",
+  "m1": 19.9,
+  "finisher": 19.5,
+  "critical": 55.9,
+  "critical_hits": 1,
+  "swing_gap": 0.42,
+  "recovery": 0.88,
+  "hit_window_start": 0.23,
+  "crit_lock": 0.85,
+  "m1_range": 6.5,
+  "m1_width": 8.5,
+  "tier_speedup": true,
+  "effects": { "bleed": 8 },
+  "draft_effects": [],
+  "note": "Same numbers as the proposed Dual Daggers, as an example of the file format."
+}

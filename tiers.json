@@ -1,0 +1,11 @@
+{
+  "_about": "Power Score bands. 'target' is the number to aim for (the middle of the band).",
+  "tiers": [
+    {"id": "starter",   "name": "Starter",   "low": 90,  "high": 97,  "target": 94,    "how": "Everyone",                                  "rule": "No special effects"},
+    {"id": "common",    "name": "Common",    "low": 98,  "high": 104, "target": 101,   "how": "Path shops or early drops",                 "rule": "One simple trait"},
+    {"id": "rare",      "name": "Rare",      "low": 106, "high": 112, "target": 109,   "how": "Drops",                                     "rule": "A clear playstyle"},
+    {"id": "epic",      "name": "Epic",      "low": 115, "high": 122, "target": 118.5, "how": "Harder drops",                              "rule": "One signature mechanic"},
+    {"id": "legendary", "name": "Legendary", "low": 128, "high": 136, "target": 132,   "how": "Level 350 and stat requirements",           "rule": "Signature mechanic plus guardbreak or unparryable, not both"},
+    {"id": "soulbound", "name": "Soulbound", "low": 140, "high": 148, "target": 144,   "how": "Path ultimate, bound to the character",    "rule": "Unique path mechanic"}
+  ]
+}

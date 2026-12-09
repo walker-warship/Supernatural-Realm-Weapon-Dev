@@ -1,0 +1,75 @@
+{
+  "_about": "Role presets: the timing and hitbox numbers a role starts from. They come from the proposed roster. Times are in seconds before the Tier 7 speed-up. 'critical_hits' is information only.",
+  "archetypes": [
+    {
+      "id": "fallback", "name": "Fallback", "example": "Fists",
+      "summary": "Free weapon that every path owns; sits below every weapon you earn.",
+      "wins_through": "Quick startup", "gives_up": "Reach and damage",
+      "typical_tiers": ["starter"],
+      "preset": {"swing_gap": 0.48, "recovery": 0.95, "hit_window_start": 0.22, "crit_lock": 0.85, "m1_range": 6.0, "m1_width": 7.0, "finisher_ratio": 1.00, "critical_hits": 1}
+    },
+    {
+      "id": "balanced", "name": "Balanced", "example": "Sword",
+      "summary": "No extreme strength or weakness; the yardstick the rest are measured against.",
+      "wins_through": "No extreme weakness", "gives_up": "No standout strength",
+      "typical_tiers": ["common"],
+      "preset": {"swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "finisher_ratio": 0.98, "critical_hits": 1}
+    },
+    {
+      "id": "control", "name": "Control", "example": "Mage Staff",
+      "summary": "Wider coverage for spacing and elemental or caster play.",
+      "wins_through": "Coverage and spacing", "gives_up": "Conventional burst",
+      "typical_tiers": ["common", "rare"],
+      "preset": {"swing_gap": 0.52, "recovery": 1.04, "hit_window_start": 0.25, "crit_lock": 0.85, "m1_range": 7.4, "m1_width": 8.5, "finisher_ratio": 1.00, "critical_hits": 1}
+    },
+    {
+      "id": "speed", "name": "Speed", "example": "Dagger",
+      "summary": "Fastest swings; wins through pressure rather than single hits.",
+      "wins_through": "Attack frequency and pressure", "gives_up": "Damage per hit and reach",
+      "typical_tiers": ["common", "rare"],
+      "preset": {"swing_gap": 0.42, "recovery": 0.85, "hit_window_start": 0.22, "crit_lock": 0.80, "m1_range": 6.0, "m1_width": 7.0, "finisher_ratio": 0.98, "critical_hits": 1}
+    },
+    {
+      "id": "combo", "name": "Combo", "example": "Dual Daggers",
+      "summary": "Multi-hit strings that reward keeping momentum.",
+      "wins_through": "Momentum and a big Critical", "gives_up": "Reach",
+      "typical_tiers": ["rare"],
+      "preset": {"swing_gap": 0.42, "recovery": 0.88, "hit_window_start": 0.23, "crit_lock": 0.85, "m1_range": 6.5, "m1_width": 8.5, "finisher_ratio": 0.98, "critical_hits": 1}
+    },
+    {
+      "id": "precision", "name": "Precision", "example": "Minuit Needle",
+      "summary": "Long reach and a multi-hit Critical that rewards accurate timing.",
+      "wins_through": "Long-reach, multi-hit Critical", "gives_up": "Long Critical commitment",
+      "typical_tiers": ["epic"],
+      "preset": {"swing_gap": 0.44, "recovery": 0.95, "hit_window_start": 0.24, "crit_lock": 1.50, "m1_range": 8.5, "m1_width": 9.0, "finisher_ratio": 0.98, "critical_hits": 5}
+    },
+    {
+      "id": "heavy", "name": "Heavy commitment", "example": "Zweihander",
+      "summary": "Slow, committed swings that hit hard and punish.",
+      "wins_through": "Impact and punish damage", "gives_up": "Cadence and recovery",
+      "typical_tiers": ["epic"],
+      "preset": {"swing_gap": 0.60, "recovery": 1.18, "hit_window_start": 0.32, "crit_lock": 1.05, "m1_range": 9.2, "m1_width": 9.8, "finisher_ratio": 1.05, "critical_hits": 2}
+    },
+    {
+      "id": "reach", "name": "Reach", "example": "Nightglass Scythe",
+      "summary": "Controls space with the widest sweep.",
+      "wins_through": "Coverage of space", "gives_up": "Slow recovery",
+      "typical_tiers": ["legendary", "soulbound"],
+      "preset": {"swing_gap": 0.55, "recovery": 1.18, "hit_window_start": 0.34, "crit_lock": 1.20, "m1_range": 10.5, "m1_width": 11.5, "finisher_ratio": 0.98, "critical_hits": 1}
+    },
+    {
+      "id": "impact", "name": "Impact", "example": "Packmaster's Cleave",
+      "summary": "Hardest individual hits; wins through decisive blows.",
+      "wins_through": "Hardest hits and guard pressure", "gives_up": "Punishable when it misses",
+      "typical_tiers": ["legendary", "soulbound"],
+      "preset": {"swing_gap": 0.58, "recovery": 1.10, "hit_window_start": 0.37, "crit_lock": 1.05, "m1_range": 10.0, "m1_width": 10.5, "finisher_ratio": 1.07, "critical_hits": 1}
+    },
+    {
+      "id": "custom", "name": "Custom", "example": "none",
+      "summary": "Start from the Balanced numbers and enter every value yourself.",
+      "wins_through": "Whatever you design", "gives_up": "Whatever you design",
+      "typical_tiers": [],
+      "preset": {"swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "finisher_ratio": 0.98, "critical_hits": 1}
+    }
+  ]
+}

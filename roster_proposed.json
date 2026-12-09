@@ -1,0 +1,14 @@
+{
+  "_about": "The proposed roster from the Combat Rebalance Proposal (400 stat points, Tier 7). Tiers follow the current design: the Nightglass Scythe and Packmaster's Cleave are Soulbound. Their proposed numbers were solved for the Legendary band (128-136), so they score below the Soulbound band (140-148) and need re-solving.",
+  "weapons": [
+    {"name": "Fists", "tier": "starter", "m1": 20.1, "finisher": 20.1, "critical": 47.8, "swing_gap": 0.48, "recovery": 0.95, "hit_window_start": 0.22, "crit_lock": 0.85, "m1_range": 6.0, "m1_width": 7.0, "effects": {}},
+    {"name": "Sword", "tier": "common", "m1": 21.9, "finisher": 21.5, "critical": 49.3, "swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "effects": {"bleed": 8}},
+    {"name": "Mage Staff", "tier": "common", "m1": 22.8, "finisher": 22.8, "critical": 49.8, "swing_gap": 0.52, "recovery": 1.04, "hit_window_start": 0.25, "crit_lock": 0.85, "m1_range": 7.4, "m1_width": 8.5, "effects": {}},
+    {"name": "Dagger", "tier": "common", "m1": 18.8, "finisher": 18.4, "critical": 48.3, "swing_gap": 0.42, "recovery": 0.85, "hit_window_start": 0.22, "crit_lock": 0.80, "m1_range": 6.0, "m1_width": 7.0, "effects": {"bleed": 8}},
+    {"name": "Dual Daggers", "tier": "rare", "m1": 19.9, "finisher": 19.5, "critical": 55.9, "swing_gap": 0.42, "recovery": 0.88, "hit_window_start": 0.23, "crit_lock": 0.85, "m1_range": 6.5, "m1_width": 8.5, "effects": {"bleed": 8}},
+    {"name": "Minuit Needle", "tier": "epic", "m1": 21.6, "finisher": 21.2, "critical": 95.6, "critical_hits": 5, "swing_gap": 0.44, "recovery": 0.95, "hit_window_start": 0.24, "crit_lock": 1.50, "m1_range": 8.5, "m1_width": 9.0, "effects": {"bleed": 8}},
+    {"name": "Zweihander", "tier": "epic", "m1": 28.5, "finisher": 29.9, "critical": 70.8, "critical_hits": 2, "swing_gap": 0.60, "recovery": 1.18, "hit_window_start": 0.32, "crit_lock": 1.05, "m1_range": 9.2, "m1_width": 9.8, "effects": {"unparryable_crit": 1}},
+    {"name": "Nightglass Scythe", "tier": "soulbound", "m1": 29.8, "finisher": 29.2, "critical": 80.0, "swing_gap": 0.55, "recovery": 1.18, "hit_window_start": 0.34, "crit_lock": 1.20, "m1_range": 10.5, "m1_width": 11.5, "effects": {"unparryable_crit": 1, "bleed": 6}},
+    {"name": "Packmaster's Cleave", "tier": "soulbound", "m1": 30.2, "finisher": 32.3, "critical": 75.2, "swing_gap": 0.58, "recovery": 1.10, "hit_window_start": 0.37, "crit_lock": 1.05, "m1_range": 10.0, "m1_width": 10.5, "effects": {"guardbreak_crit": 1}}
+  ]
+}

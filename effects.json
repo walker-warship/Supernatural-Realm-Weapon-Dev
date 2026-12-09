@@ -1,0 +1,38 @@
+{
+  "_about": "The effect score (Utility) table. kind 'flat' = a fixed number of points; kind 'per_unit' = points for every 1 unit (for example every 1% bleed). 'agreed' must be true before a weapon that uses the effect can ship (guardrail 5). To add a new effect, copy a block, give it a new id, set agreed to false, and flip it to true once the team signs off on the value. exclusive_with lists effects it can never be combined with (guardrail 3).",
+  "effects": [
+    {
+      "id": "guardbreak_crit",
+      "name": "Guardbreaking Critical",
+      "kind": "flat",
+      "value": 6.0,
+      "unit": "",
+      "agreed": true,
+      "source": "Combat Rebalance Proposal, Power Score table",
+      "description": "The Critical breaks an active guard.",
+      "exclusive_with": ["unparryable_crit"]
+    },
+    {
+      "id": "unparryable_crit",
+      "name": "Unparryable Critical",
+      "kind": "flat",
+      "value": 4.0,
+      "unit": "",
+      "agreed": true,
+      "source": "Combat Rebalance Proposal, Power Score table",
+      "description": "The Critical cannot be parried.",
+      "exclusive_with": ["guardbreak_crit"]
+    },
+    {
+      "id": "bleed",
+      "name": "Bleed",
+      "kind": "per_unit",
+      "value": 0.25,
+      "unit": "% bleed",
+      "agreed": true,
+      "source": "Combat Rebalance Proposal, Power Score table",
+      "description": "Bleed damage as a percentage. Every 1% is worth 0.25 points.",
+      "exclusive_with": []
+    }
+  ]
+}

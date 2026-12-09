@@ -1,0 +1,14 @@
+{
+  "_about": "Today's weapons, from the live game (place version 4843, numbers last changed 2026-12-06), at 400 stat points, Tier 7. 'tier_speedup' is false for weapons that skip the 12% Tier 7 speed-up. The Needle's critical_lock includes its 1.00 s lag. Scores here are the audit: many weapons sit outside their tier band.",
+  "weapons": [
+    {"name": "Fists", "tier": "starter", "m1": 23.3, "finisher": 22.9, "critical": 32.4, "swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "tier_speedup": true, "effects": {}},
+    {"name": "Sword", "tier": "common", "m1": 23.3, "finisher": 22.9, "critical": 32.4, "swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "tier_speedup": true, "effects": {"bleed": 8}},
+    {"name": "Mage Staff", "tier": "common", "m1": 21.0, "finisher": 20.9, "critical": 31.1, "swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "tier_speedup": true, "effects": {}},
+    {"name": "Dagger", "tier": "common", "m1": 23.3, "finisher": 22.9, "critical": 32.4, "swing_gap": 0.40, "recovery": 0.81, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "tier_speedup": false, "effects": {"bleed": 8}},
+    {"name": "Dual Daggers", "tier": "rare", "m1": 23.3, "finisher": 22.9, "critical": 32.4, "swing_gap": 0.50, "recovery": 1.01, "hit_window_start": 0.24, "crit_lock": 0.85, "m1_range": 6.8, "m1_width": 8.0, "tier_speedup": true, "effects": {"bleed": 4}},
+    {"name": "Minuit Needle", "tier": "epic", "m1": 23.3, "finisher": 22.9, "critical": 36.5, "critical_hits": 5, "swing_gap": 0.40, "recovery": 0.91, "hit_window_start": 0.24, "crit_lock": 2.29, "m1_range": 8.5, "m1_width": 9.0, "tier_speedup": false, "effects": {"bleed": 5}},
+    {"name": "Zweihander", "tier": "epic", "m1": 23.3, "finisher": 22.9, "critical": 34.7, "critical_hits": 2, "swing_gap": 0.60, "recovery": 1.21, "hit_window_start": 0.31, "crit_lock": 1.05, "m1_range": 9.0, "m1_width": 9.5, "tier_speedup": true, "effects": {"unparryable_crit": 1}},
+    {"name": "Nightglass Scythe", "tier": "soulbound", "m1": 32.5, "finisher": 32.0, "critical": 40.5, "swing_gap": 0.45, "recovery": 1.20, "hit_window_start": 0.32, "crit_lock": 1.42, "m1_range": 10.5, "m1_width": 10.5, "tier_speedup": false, "effects": {"guardbreak_crit": 1, "unparryable_crit": 1}},
+    {"name": "Packmaster's Cleave", "tier": "soulbound", "m1": 33.2, "finisher": 35.6, "critical": 40.5, "swing_gap": 0.50, "recovery": 0.95, "hit_window_start": 0.37, "crit_lock": 0.93, "m1_range": 10.5, "m1_width": 10.5, "tier_speedup": false, "effects": {"guardbreak_crit": 1, "unparryable_crit": 1}}
+  ]
+}
